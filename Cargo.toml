@@ -1,0 +1,13 @@
+[package]
+name = "kdb_parquet_reader"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "kdb_parquet_reader"
+crate-type = ["cdylib"]
+
+[dependencies]
+kdbplus = { version = "0.3", features = ["api"] }
+polars = { version = "0.44", features = ["lazy", "parquet", "dtype-full", "json"] }
+serde_json = "1.0"
